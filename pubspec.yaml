@@ -1,0 +1,23 @@
+name: uno_flutter
+description: Juego UNO en Flutter
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.0
+  crypto: ^3.0.3
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.1
+flutter:
+  uses-material-design: true
+# Icono de la aplicación
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: assets/icon/icono.png
+  adaptive_icon_background: "#E00000"
+  adaptive_icon_foreground: assets/icon/icono.png
